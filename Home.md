@@ -14,7 +14,8 @@ Quick Start
 -------------------------------
 
 1. HTMl:
-    <form id="myForm">
+
+<form id="myForm">
       <div class="form-group">
         <a href="#myForm" class="btn btn-info openCrop">Enviar Imagem</a>
       </div>
@@ -24,7 +25,6 @@ Quick Start
         <input type="text" id="cropPath" name="cropPath" class="noUi" value="foto/crp/cortada.png">
       </div>
     </form>
-
 
 		
 License
