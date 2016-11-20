@@ -15,16 +15,16 @@ Quick Start
 
 1. HTMl:
 
-<form id="myForm">
-      <div class="form-group">
-        <a href="#myForm" class="btn btn-info openCrop">Enviar Imagem</a>
-      </div>
-      <div class="hidden">
-        <input type="text" id="extAccept" name="extAccept" class="noUi" value="jpg,png">
-        <input type="text" id="cropSize" name="cropSize" class="noUi" value="500x150">
-        <input type="text" id="cropPath" name="cropPath" class="noUi" value="foto/crp/cortada.png">
-      </div>
-    </form>
+`<form id="myForm">`
+      `<div class="form-group">`
+        `<a href="#myForm" class="btn btn-info openCrop">Enviar Imagem</a>`
+      `</div>`
+      `<div class="hidden">`
+        `<input type="text" id="extAccept" name="extAccept" class="noUi" value="jpg,png">`
+        `<input type="text" id="cropSize" name="cropSize" class="noUi" value="500x150">`
+        `<input type="text" id="cropPath" name="cropPath" class="noUi" value="foto/crp/cortada.png">`
+      `</div>`
+    `</form>`
 
 		
 License
