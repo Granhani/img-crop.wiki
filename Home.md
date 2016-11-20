@@ -14,18 +14,28 @@ Quick Start
 -------------------------------
 
 1. HTMl:
+```
+<form id="myForm">
+    <div class="form-group">
+        <!-- a class .openCrop inicia a função -->
+        <!-- botão para adicionar a nova imagem -->
+        <a href="#myForm" class="btn btn-info openCrop">Enviar Imagem</a>
+    </div>
+    <div class="hidden">
+        <!-- extAccept: quais tipos de arquivo são aceitos -->
+        <!-- se nenhum valor for passado default: .jpg,.jpeg,.png  -->
+        <input type="text" name="extAccept" value="jpg,png">
+        
+        <!-- cropSize: o tamanho que a imagem final deve ter -->
+        <!-- dimensões do corte width x height -->
+        <input type="text" name="cropSize"  value="500x150">
 
-`<form id="myForm">`
-      `<div class="form-group">`
-        `<a href="#myForm" class="btn btn-info openCrop">Enviar Imagem</a>`
-      `</div>`
-      `<div class="hidden">`
-        `<input type="text" id="extAccept" name="extAccept" class="noUi" value="jpg,png">`
-        `<input type="text" id="cropSize" name="cropSize" class="noUi" value="500x150">`
-        `<input type="text" id="cropPath" name="cropPath" class="noUi" value="foto/crp/cortada.png">`
-      `</div>`
-    `</form>`
-
+        <!-- cropPath: o caminho de destino onde o arquivo sera salvo -->
+        <!-- diretório e nome do arquivo -->
+        <input type="text" name="cropPath"  value="foto/crp/cortada.png">
+    </div>
+</form>
+```
 		
 License
 -------------------------------
