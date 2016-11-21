@@ -6,9 +6,10 @@ Instalação
 Copie o diretório imgcrop para dentro da pasta do seu projeto.
 inclua na página os seguintes arquivos.
 
-1. libs/imgcrop/css/img-crop.css
+1. imgcrop/css/img-crop.css
 2. jquery.js
-3. libs/imgcrop/js/img-crop.js 
+3. imgcrop/js/jquery-ui.min.js
+4. imgcrop/js/img-crop.js 
 
 Quick Start
 -------------------------------
@@ -17,7 +18,7 @@ Quick Start
 ```
 <html>
     <head>
-        <link rel="stylesheet" type="text/css" href="libs/imgcrop/css/img-crop.css">
+        <link rel="stylesheet" type="text/css" href="../dist/imgcrop/css/img-crop.css">
     </head>
     <body>
         <div>
@@ -27,7 +28,7 @@ Quick Start
                     <!-- a class .openCrop inicia a função -->
                     <!-- botão para adicionar a nova imagem -->
                     <a href="#myForm" class="btn btn-info openCrop pull-right">
-                       <i class="glyphicon glyphicon-picture"></i> Alterar Imagem
+                        <i class="glyphicon glyphicon-picture"></i> Alterar Imagem
                     </a>
                     <!-- o botão não precisa estar dentro do formulário -->
                     <!-- basta colocar no href o id do form que contem: cropSize, cropPath -->
@@ -49,7 +50,7 @@ Quick Start
         </div>
         <script type="text/javascript" src="https://code.jquery.com/jquery-3.1.1.min.js"></script>
         <script type="text/javascript" src="../dist/imgcrop/js/jquery-ui.min.js"></script>
-        <script type="text/javascript" src="libs/imgcrop/js/img-crop.js"></script>
+        <script type="text/javascript" src="../dist/imgcrop/js/img-crop.js"></script>
     </body>
 </html>
 ```
